@@ -39,7 +39,7 @@ from pysnmp.smi import compiler, view
 from requests.adapters import HTTPAdapter
 
 DIR = os.path.dirname(os.path.abspath(__file__))
-VERSION = "3.0.0"
+VERSION = "3.1.0"
 DEFAULT_MAX_CONCURRENT_DEVICES = 50
 SCAN_BATCH_SIZE = 1000
 # bounds a walk whatever the agent answers
